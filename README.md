@@ -1,11 +1,12 @@
 # Echo Preview for Windows x64
 
-[Download the 0.6.24 Preview installer](https://raw.githubusercontent.com/pk72826143/echo-releases/preview/v0.6.24/EchoPreview-0.6.24-x64.exe)
+[Download the 0.6.25 Preview installer](https://raw.githubusercontent.com/pk72826143/echo-releases/preview/v0.6.25/EchoPreview-0.6.25-x64.exe)
 
-Run this installer once to move an existing Echo installation to Preview. It replaces the regular app and uses the existing Equalizer APO installation. Back up your profiles first. Older versions cannot read profiles saved with the new effects enabled.
+Run this installer once to move an existing Echo installation to Preview. It replaces the regular app and uses the existing Equalizer APO installation. Back up profiles before switching or rolling back: older versions cannot import Echo12 (Output Drive enabled).
 
-Use **Settings → Updates → Check for updates** for future preview builds. Only Preview reads this branch. For the regular channel, reinstall the [regular release](https://github.com/pk72826143/echo-releases/releases/latest).
+Use **Settings → Updates → Check for updates** for future Preview builds. Only Preview reads this branch. For the regular channel, reinstall the [regular release](https://github.com/pk72826143/echo-releases/releases/latest).
 
-Select **Measured Natural 2.0** from Sound profiles. It inherits your saved Measured Natural settings on first use for that output, or uses Start Light if no original slot exists. Compare the two at low volume. The new preset adjusts warmth and treble and adds 1.8 dB before peak protection. Actual level changes depend on the signal. Older builds cannot import the new Echo11 preset format.
+## 0.6.25
+Select **Measured Natural Loud** from Sound profiles for the tested 3.1 tuning with 85% Output Drive, or enable the adjustable slider in **More effects → Sound Engine 2.0**. Prior profiles remain unchanged when Output Drive is off. Five synthetic stereo mixtures showed +0.32 to +0.91 dB average signal level at the same −1 dBFS peak ceiling; actual results depend on audio and require Windows listening tests. The stable channel remains 0.6.21.
 
-This is a public testing build. Windows playback and installation still need device testing.
+[Detailed Preview notes](v0.6.25/README.md).
